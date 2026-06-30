@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4c0052/WYG/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 撰
+  hash: sha256:6c5ae9564292c109a98624cf08856367b16e5d2522cee022cc1426a225739c9a
+metadata:
+  title: 呂和叔文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:18:49.011846'
+  source:
+    repository: kanripo
+    path: KR4c0052/KR4c0052_010.txt
+hash: sha256:4cca6bb82ace367a0aa698b0d74c1c8a9985c0ae1143d9d9ac8cd219bc274a48
